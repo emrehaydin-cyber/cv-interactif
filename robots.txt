@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cv-interactif.emreh-aydin.workers.dev/sitemap.xml
